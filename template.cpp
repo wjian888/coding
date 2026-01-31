@@ -1,0 +1,19 @@
+#include <bits/stdc++.h>
+#define DEBUG false
+#define int long long
+#define inf 0x3f3f3f3f3f3f3f3f
+#define endl '\n'
+using namespace std;
+
+//
+
+signed main() {
+    if(!DEBUG){
+        ios::sync_with_stdio(false); cin.tie(0); cout.tie(0);
+    }
+    else{
+        (void)freopen("shell.in", "r", stdin);
+        (void)freopen("shell.out", "w", stdout); 
+    }
+    
+}
